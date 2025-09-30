@@ -1,0 +1,10 @@
+[project]
+name = "comfyui-stegaflow"
+description = "ComfyUI custom node pack for embedding workflow data in image pixels using steganography"
+version = "1.0.0"
+requires-python = ">= 3.9"
+license = {text = "MIT"}
+
+[tool.comfy]
+DisplayName = "Stegaflow"
+web = "js"
