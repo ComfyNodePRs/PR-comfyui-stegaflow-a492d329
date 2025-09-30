@@ -2,6 +2,10 @@
 
 A ComfyUI custom node pack that embeds workflow data into image pixels using steganography (LSB encoding), allowing workflows to be recovered from images even if PNG metadata is stripped.
 
+
+## Vibe Coding Disclaimer
+This custom node pack was totally vibe coded as a proof-of-concept. I took a glance at the implementation and it's pretty bad (e.g. creating a giant list of all pixels in the image). But it works!
+
 ## Features
 
 - **Save Image (Stegaflow)** node - Saves images with workflow data embedded in pixels
